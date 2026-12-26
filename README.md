@@ -1,35 +1,29 @@
-# Abrham Achemo
+# Abraham Fikadu
 
-AI engineer, independent. I build agent systems that have to work on the first
-try: structured outputs, verification steps, graceful fallbacks, and containers
-that run on AMD GPUs under ROCm.
+AI engineer, independent, in Addis Ababa. I build AI agents and document tools
+that check their answers and ask a person before they act.
 
-**What I work on**
-
-- Retrieval and document-understanding agents over messy, mixed-format inputs
-  (PDF, images, spreadsheets, logs) — including the parts that usually break:
-  withdrawn revisions, encrypted files, binary junk.
-- Web-grounded agents that cite what they used and refuse when the evidence
-  isn't there, instead of guessing.
-- Reliability engineering around models: self-checks, deterministic fallbacks,
-  reproducible Docker builds.
+[![Microsoft Pro Badge: GitHub Copilot, Proficient](https://img.shields.io/badge/Microsoft_Pro_Badge-GitHub_Copilot_Proficient-0078D4)](https://www.credly.com/badges/75a83d06-57a6-42fe-98c7-090c28ed9eda)
+[![AMD ROCm Certified Associate](https://img.shields.io/badge/AMD-ROCm_Certified_Associate-ED1C24)](https://www.credly.com/badges/1fbf48fe-3b93-44e9-a658-0f8ef7400cb0)
 
 **Selected work**
 
 | Project | What it is |
 |---|---|
-| [amd-caption-agent](https://github.com/abrsh43210/amd-caption-agent) | Multi-agent video captioning with vision fusion, a critic loop, and hybrid fallbacks. Containerised. |
-| [amd-league-mc3-rag-public](https://github.com/abrsh43210/amd-league-mc3-rag-public) | Retrieval-augmented question answering over a mixed-file corpus, with answer verification and source citation. Runs on AMD ROCm. |
-| [amd-league-mc4-web-public](https://github.com/abrsh43210/amd-league-mc4-web-public) | Web retrieval agent that grounds every answer in fetched pages and refuses unsupported ones. |
+| [Handover Buddy](https://devpost.com/software/handover-buddy) | A Rovo agent for Jira and Confluence that writes a handover brief and saves it only after the user agrees. My Atlassian Codegeist 2026 entry. |
+| [MCP Trust Gate](https://github.com/abrsh43210/mcp-trust-gate) | Test-runs MCP servers in a sandbox, scores their safety, and needs human approval before connecting. [See results](https://abrsh43210.github.io/mcp-trust-gate/). |
+| [Grounded RAG](https://github.com/abrsh43210/amd-league-mc3-rag-public) | Answers questions over mixed files and returns the source files. Scored 10/10, tied 1st, in AMD AI League Match 3. |
+| [Code Repair Agent](https://github.com/abrsh43210/amd-code-repair-agent) | Writes a code fix, runs the tests, and keeps the best result. A practice project on AMD GPUs. |
 
 **Background**
 
-- AMD ROCm Certified Associate.
-- 14 courses completed in the AMD AI Academy.
-- Competing in the AMD AI League, building containerised agents graded on AMD
-  Instinct GPUs under ROCm — OCR extraction, retrieval, and web research.
-- Studying Architecture and Urban Planning at Unity University.
+- #10 of 1,000+ participants at the AMD AI League's 1 December 2026 close, as a solo entrant.
+- AMD ROCm Certified Associate, and 25 AMD AI Academy courses completed.
+- Microsoft Pro Badge: GitHub Copilot, Proficient. A skill badge based on real use, valid to June 2027.
+- Freelance financial records analyst: reconciled 5,000+ bank transactions from four banks.
+- Architecture and Urban Planning at Unity University; final project pending.
+- Amharic (native) and English (upper intermediate).
 
-Open to freelance and contract AI engineering work.
+Open to remote and freelance work.
 
-**Contact** — [LinkedIn](https://www.linkedin.com/in/abrham-achemo-0315a1156)
+**Contact:** [LinkedIn](https://www.linkedin.com/in/abraham-fikadu) · [Badges on Credly](https://www.credly.com/users/abraham-fikadu) · abrahamgetachew23@gmail.com
