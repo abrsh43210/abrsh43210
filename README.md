@@ -17,7 +17,7 @@ that check their answers and ask a person before they act.
 
 **Background**
 
-- #10 of 1,000+ participants at the AMD AI League's 1 December 2026 close, as a solo entrant.
+- 7th in Top Builders (Hall of Fame), AMD AI League 2026, solo entrant.
 - AMD ROCm Certified Associate, and 25 AMD AI Academy courses completed.
 - Microsoft Pro Badge: GitHub Copilot, Proficient. A skill badge based on real use, valid to June 2027.
 - Freelance financial records analyst: reconciled 5,000+ bank transactions from four banks.
@@ -26,4 +26,4 @@ that check their answers and ask a person before they act.
 
 Open to remote and freelance work.
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/abraham-fikadu) · [Badges on Credly](https://www.credly.com/users/abraham-fikadu) · abrahamgetachew23@gmail.com
+**Contact:** [Website](https://abrsh43210.github.io/abraham-fikadu/) · [LinkedIn](https://www.linkedin.com/in/abraham-fikadu) · [Badges on Credly](https://www.credly.com/users/abraham-fikadu) · abrahamgetachew23@gmail.com
